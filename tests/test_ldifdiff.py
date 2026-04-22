@@ -18,14 +18,14 @@ TEST_PARSE_CASES = sorted(
 
 @pytest.mark.parametrize("case", TEST_DIFF_CASES)
 def test_ldifdiff_diff(case, capsys):
-    a_file = DATA_DIR / f"{case}.a.ldif"
-    b_file = DATA_DIR / f"{case}.b.ldif"
-    c_file = DATA_DIR / f"{case}.c.ldif"
+    file_a = DATA_DIR / f"{case}.a.ldif"  # old
+    file_b = DATA_DIR / f"{case}.b.ldif"  # new
+    file_c = DATA_DIR / f"{case}.c.ldif"  # diff
 
-    main([str(a_file), str(b_file)])
+    main([str(file_a), str(file_b)])
 
     captured = capsys.readouterr()
-    expected = c_file.read_text()
+    expected = file_c.read_text()
     assert captured.out == expected
 
 
