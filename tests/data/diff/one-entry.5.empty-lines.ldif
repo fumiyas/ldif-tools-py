@@ -1,0 +1,13 @@
+
+
+# This is a comment. This is a comment too. Blah, Blah ...
+dn: cn=user1,ou=Users,dc=example,dc=jp
+cn: user1
+#comment: comment
+givenName;lang-ja:: 44Gq44Gq44GX
+xyzXyz: foobar: qux
+
+# foo: bar
+
+#foo: bar
+
