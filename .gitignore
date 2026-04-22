@@ -1,0 +1,5 @@
+Makefile.local
+__pycache__
+dist
+uv.lock
+src/*.egg-info
