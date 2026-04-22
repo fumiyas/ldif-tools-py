@@ -4,7 +4,7 @@ import pytest
 
 from ldifdiff import main
 
-DATA_DIR = pathlib.Path(__file__).parent / "data"
+DATA_DIR = pathlib.Path(__file__).parent / "data" / "diff"
 
 TEST_CASES = sorted(
     {p.stem.rsplit(".", 1)[0] for p in DATA_DIR.glob("*.a.ldif")}
