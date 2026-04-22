@@ -1,0 +1,16 @@
+dn: uid=user1,ou=People,dc=example,dc=com
+changetype: delete
+
+dn: uid=user4,ou=People,dc=example,dc=com
+changetype: add
+objectClass: inetOrgPerson
+cn: User Four
+sn: Four
+uid: user4
+
+dn: uid=user2,ou=People,dc=example,dc=com
+changetype: modify
+replace: cn
+cn: User Two Modified
+-
+

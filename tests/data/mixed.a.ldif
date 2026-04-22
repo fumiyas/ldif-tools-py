@@ -1,0 +1,17 @@
+dn: uid=user1,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: User One
+sn: One
+uid: user1
+
+dn: uid=user2,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: User Two
+sn: Two
+uid: user2
+
+dn: uid=user3,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: User Three
+sn: Three
+uid: user3

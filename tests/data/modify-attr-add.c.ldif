@@ -1,0 +1,6 @@
+dn: uid=user1,ou=People,dc=example,dc=com
+changetype: modify
+add: mail
+mail: user1@example.com
+-
+

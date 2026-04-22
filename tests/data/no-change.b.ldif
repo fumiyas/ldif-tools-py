@@ -1,0 +1,5 @@
+dn: uid=user1,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: User One
+sn: One
+uid: user1
