@@ -1,0 +1,49 @@
+[project]
+name = "ldif-tools-py"
+dynamic = ["version"]
+description = "LDIF tools implemented in Python"
+authors = [
+    {name = "SATOH Fumiyasu", email = "fumiyas@osstech.co.jp"},
+]
+license = "GPL-3.0-or-later"
+dependencies = []
+requires-python = ">=3.9"
+#readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/fumiyas/ldif-tools-py"
+#Downloads = "https://pypi.org/project/ldif-tools/"
+
+[project.scripts]
+ldifdiff = "ldifdiff:main"
+
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [
+    "setuptools>=77",
+    "setuptools-scm[toml]>=8",
+]
+
+[tool.setuptools]
+py-modules = ["ldifdiff"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "tox-uv>=1.33; python_version >= '3.10'",
+]
+
+[tool.setuptools_scm]
+
+[[tool.uv.index]]
+name = "pypi-ldif-tools"
+url = "https://pypi.org/simple"
+publish-url = "https://upload.pypi.org/legacy/"
+
+[[tool.uv.index]]
+name = "test-pypi-ldif-tools"
+url = "https://test.pypi.org/simple"
+publish-url = "https://test.pypi.org/legacy/"
